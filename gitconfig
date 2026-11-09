@@ -12,3 +12,5 @@
 [user]
 	name = xpac
 	email = xpac@areafunky.net
+[pull]
+	rebase = false
