@@ -3,6 +3,7 @@ Host *
 
 Host bosco
   HostName bosco.home.areafunky.net
+  User root
 
 Host murmel
   HostName murmel.areafunky.net
@@ -22,3 +23,15 @@ Host limbo-vpn
 
 Host hafen
   Hostname hafen.home.areafunky.net
+
+Host dgxa100
+  Hostname dgxa100.ccloud.ninja
+  User bjhanse
+
+Host inventura
+  Hostname 192.168.24.17
+  User bhansen
+
+Host eieiei
+  Hostname 192.168.24.16
+  User bhansen

@@ -115,6 +115,9 @@ shopt -s extglob
 # enables ** to recursively match directories
 shopt -s globstar
 
+# enable case-insensitive auto complete
+bind 'set completion-ignore-case on'
+
 # tmux TERM fix
 alias tmux='TERM=screen-256color tmux'
 
